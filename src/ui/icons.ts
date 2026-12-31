@@ -1,0 +1,17 @@
+export const icons = {
+  back: `<svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg>`,
+  undo: `<svg viewBox="0 0 24 24"><path d="M8 7H4v4"/><path d="M4 11a8 8 0 1 0 2.2-5.5"/></svg>`,
+  reset: `<svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v5h-5"/></svg>`,
+  hint: `<svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 1 3.5 10.8c-.8.6-1.5 1.5-1.5 2.7h-4c0-1.2-.7-2.1-1.5-2.7A6 6 0 0 1 12 3z"/></svg>`,
+  play: `<svg viewBox="0 0 24 24"><path d="M8 6v12l10-6z" fill="currentColor" stroke="none"/></svg>`,
+  levels: `<svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>`,
+  town: `<svg viewBox="0 0 24 24"><path d="M4 20V10l5-4 5 4v10"/><path d="M14 20V9l6 3v8"/><path d="M8 20v-4h2v4"/></svg>`,
+  shop: `<svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>`,
+  mute: `<svg viewBox="0 0 24 24"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/><path d="M18.5 7a7 7 0 0 1 0 10"/></svg>`,
+  muted: `<svg viewBox="0 0 24 24"><path d="M4 10v4h3l4 3V7L7 10H4z"/><path d="m16 10 5 5"/><path d="m21 10-5 5"/></svg>`,
+  go: `<svg viewBox="0 0 24 24"><path d="M4 12h12"/><path d="m12 6 6 6-6 6"/></svg>`,
+  next: `<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>`,
+  menu: `<svg viewBox="0 0 24 24"><path d="M5 7h14"/><path d="M5 12h14"/><path d="M5 17h14"/></svg>`,
+  daily: `<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M4 10h16"/></svg>`,
+  endless: `<svg viewBox="0 0 24 24"><path d="M7 12a4 4 0 1 1 4 4"/><path d="M17 12a4 4 0 1 0-4-4"/><path d="m9 16-2 2 2 2"/><path d="m15 8 2-2-2-2"/></svg>`,
+};
